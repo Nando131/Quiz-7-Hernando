@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f5f7fa;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.ant-modal-title {
+  font-weight: 600;
+}
+
+.ant-collapse-header {
+  font-size: 16px;
+  font-weight: 500;
+}
